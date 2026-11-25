@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "cycling-coach",
+  "mcp": {
+    "servers": {
+      "engram": {
+        "type": "local",
+        "command": ["engram", "mcp", "--tools=agent"],
+        "cwd": "."
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Never version local secrets or personal exports.
+datos.txt
+.env
+.env.*
+strava-token.xml
+*.credential.xml
+auth.json
+credentials.json
+*.key
+*.pem
+*.pfx
+*.p12
+engram.db*
+
+# Recipient records and private runtime state do not belong in this repository.
+/data/
+/knowledge/private/
+/.engram/

@@ -1,0 +1,6 @@
+data/
+knowledge/private/
+.engram/
+.env
+.env.*
+*.log
